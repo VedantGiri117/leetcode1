@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/VedantGiri117/leetcode1/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/VedantGiri117/leetcode1/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/VedantGiri117/leetcode1/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/VedantGiri117/leetcode1/tree/master/0242-valid-anagram) |
 | [0274-h-index](https://github.com/VedantGiri117/leetcode1/tree/master/0274-h-index) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/VedantGiri117/leetcode1/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Hash Table
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/VedantGiri117/leetcode1/tree/master/0138-copy-list-with-random-pointer) |
 | [0169-majority-element](https://github.com/VedantGiri117/leetcode1/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/VedantGiri117/leetcode1/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/VedantGiri117/leetcode1/tree/master/0242-valid-anagram) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/VedantGiri117/leetcode1/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Divide and Conquer
 |  |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/VedantGiri117/leetcode1/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/VedantGiri117/leetcode1/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/VedantGiri117/leetcode1/tree/master/0058-length-of-last-word) |
+| [0242-valid-anagram](https://github.com/VedantGiri117/leetcode1/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/VedantGiri117/leetcode1/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/VedantGiri117/leetcode1/tree/master/0392-is-subsequence) |
 ## Tree
